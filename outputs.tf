@@ -3,7 +3,7 @@ output "config_host" {
 }
 
 output "config_token" {
-  value = data.google_client_config.current.access_token
+  value = nonsensitive(data.google_client_config.current.access_token)
 }
 
 output "config_ca" {
