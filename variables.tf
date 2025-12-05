@@ -1,5 +1,6 @@
 variable "GOOGLE_PROJECT" {
   type        = string
+  default     = "devops-kube"
   description = "GCP project name"
 }
 
